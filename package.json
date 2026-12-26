@@ -1,0 +1,21 @@
+{
+  "name": "nitrosend-sandbox",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Unofficial sample: a local sandbox for sending email with the Nitrosend API. No email is sent.",
+  "license": "MIT",
+  "type": "module",
+  "bin": "./cli.js",
+  "exports": "./index.js",
+  "files": [
+    "cli.js",
+    "index.js"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "start": "node cli.js",
+    "test": "node --test"
+  }
+}
